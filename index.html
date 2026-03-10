@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Web Calculator</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="manual">
+
+<h2>How to Use the Calculator</h2>
+
+<ul>
+<li>Click the buttons to enter numbers and operators.</li>
+<li>You can also type numbers using your keyboard.</li>
+<li>Use +  -  *  / for operations.</li>
+<li>Press = or the Enter key to calculate the result.</li>
+<li>Press C or the Escape key to clear the display.</li>
+<li>Backspace deletes the last number.</li>
+</ul>
+
+</div>
+
+
+<div class="calculator">
+
+<input type="text" id="display" readonly>
+
+<div class="buttons">
+
+<button onclick="press('7')">7</button>
+<button onclick="press('8')">8</button>
+<button onclick="press('9')">9</button>
+<button onclick="press('+')" class="operator">+</button>
+
+<button onclick="press('4')">4</button>
+<button onclick="press('5')">5</button>
+<button onclick="press('6')">6</button>
+<button onclick="press('-')" class="operator">-</button>
+
+<button onclick="press('1')">1</button>
+<button onclick="press('2')">2</button>
+<button onclick="press('3')">3</button>
+<button onclick="press('*')" class="operator">*</button>
+
+<button onclick="clearDisplay()" class="clear">C</button>
+<button onclick="press('0')">0</button>
+<button onclick="calculate()" class="equal">=</button>
+<button onclick="press('/')" class="operator">/</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
